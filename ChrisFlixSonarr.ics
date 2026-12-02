@@ -1,0 +1,505 @@
+BEGIN:VCALENDAR
+NAME:Sonarr TV Schedule
+PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
+VERSION:2.0
+X-WR-CALNAME:Sonarr TV Schedule
+BEGIN:VEVENT
+CATEGORIES:FX
+DESCRIPTION:Hasta luego.
+DTEND:20261126T025100Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261126T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Lowdown (2025) - 2x08 - The Tower
+UID:NzbDrone_episode_38986
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC One
+DESCRIPTION:A little girl sees Father Christmas on the roof the night a sp
+ ate of robberies take place. Is Santa to blame? It's up to Humphrey to fi
+ nd out if he’s on the naughty list.
+DTEND:20261127T205800Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261127T200000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Beyond Paradise - 0x05 - Christmas Special 2026
+UID:NzbDrone_episode_40386
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:YouTube
+DESCRIPTION:Time Team returns to Garden Field for the third instalment of 
+ its investigation\, as the team delve deeper into the secrets of this ext
+ raordinary archaeological landscape. With new faces joining the dig\, fre
+ sh discoveries emerging and the British weather putting everyone to the t
+ est\, the search for the origins of Sutton Hoo is far from over!\n\nThere
+ 's plenty to get stuck into this time around! Matt\, Chris and Giselle jo
+ in the team in Garden Field to investigate a strange\, ship-like anomaly 
+ that could hold another clue to Sutton Hoo's past. Meanwhile\, Carenza le
+ ads a team of volunteers onto the muddy foreshore\, while Dani spearheads
+  the investigation in Riverview as the team battle the elements in search
+  of new discoveries.\n\nAnd back in Garden Field\, Jackie begins the deli
+ cate process of micro-excavating the newly discovered cremations. What se
+ crets might these burials reveal\, and could they help us understand more
+  about the people and rituals of this remarkable landscape?
+DTEND:20261128T234500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261128T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Time Team - 25x03 - Secrets of the River | The Sutton Hoo Dig S2 P
+ art 3
+UID:NzbDrone_episode_40388
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Here we see that Natalie's return from walking in the spiderwe
+ bs isn't the salvation it once seemed\, especially for Shauna. With new n
+ eighbors\, a change in leadership\, and the pressures of society all bear
+ ing down\, you better light your candles.
+DTEND:20261129T085700Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261129T080000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Yellowjackets - 4x02 - Human Interest
+UID:NzbDrone_episode_37905
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DESCRIPTION:When Chief Wiggum learns his son Ralph is a martial arts prodi
+ gy\, he scrambles to find money to pay for lessons. Luckily Bart is there
+  to help with a scheme to sell stolen sports merchandise.
+DTEND:20261130T012400Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T010000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Simpsons - 38x09 - Jersey Score
+UID:NzbDrone_episode_39808
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:CBS
+DESCRIPTION:When two children and their au pair vanish from a wealthy Mary
+ land family’s home\, Colter races against the clock to find them. Meanwhi
+ le\, Reenie calls in a family favor while investigating the circumstances
+  surrounding the death of Mel’s mother.
+DTEND:20261130T024200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Tracker (2024) - 4x08 - Hide and Seek
+UID:NzbDrone_episode_39852
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DESCRIPTION:Larry tries to figure out a way forward after discovering the 
+ source of his father’s troubles. At the Presidential Dinner\, the standof
+ f between Bertha and Agnes intensifies\, while George’s continued deterio
+ ration draws the wrong kind of attention.
+DTEND:20261130T025500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Gilded Age - 4x05 - Dinner Is Served
+UID:NzbDrone_episode_39868
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x01 - TBA
+UID:NzbDrone_episode_40245
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x02 - TBA
+UID:NzbDrone_episode_40246
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x03 - TBA
+UID:NzbDrone_episode_40299
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x04 - TBA
+UID:NzbDrone_episode_40300
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x05 - TBA
+UID:NzbDrone_episode_40301
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x06 - TBA
+UID:NzbDrone_episode_40302
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x07 - TBA
+UID:NzbDrone_episode_40303
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x08 - TBA
+UID:NzbDrone_episode_40304
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x09 - TBA
+UID:NzbDrone_episode_40305
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x10 - TBA
+UID:NzbDrone_episode_40306
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x11 - TBA
+UID:NzbDrone_episode_40307
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Okoo
+DTEND:20261130T232200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261130T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Dungeons & Kittens - 1x12 - TBA
+UID:NzbDrone_episode_40308
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC Two
+DESCRIPTION:Sandi Toksvig looks for the X factor with Kiri Pritchard-McLea
+ n\, Daniel Sloss\, La Voix and Alan Davies.
+DTEND:20261201T214500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261201T210000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:QI XL - 24x04 - X-Factor
+UID:NzbDrone_episode_40265
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:J.D. welcomes a familiar face back to the hospital\, while Ell
+ iot tries to manage her stress. Meanwhile\, Turk hits the basketball cour
+ t with Blake\, only to find his age is catching up with him.
+DTEND:20261203T012100Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261203T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Scrubs (2026) - 2x09 - My Worthless Peon
+UID:NzbDrone_episode_40600
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Ate already? Good\, because the official '96 Yellowjackets mem
+ orial service is now in session.
+DTEND:20261206T085700Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261206T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x03 - She's Made of Iron\, Sir
+UID:NzbDrone_episode_37906
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DESCRIPTION:Bart and Milhouse crash a bar mitzvah in tuxes and discover th
+ at no adult can resist a kid in formalwear. After Marge creates finger pu
+ ppet shows for Maggie\, Homer posts them online and believes she can beco
+ me a major performer for babies. This leads to an invitation to a baby en
+ tertainment festival in Texas.
+DTEND:20261207T012400Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261207T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x10 - Don't Marge with Texas
+UID:NzbDrone_episode_39809
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:CBS
+DESCRIPTION:When a corporate wilderness retreat takes a dangerous turn in 
+ the Sierra Nevada Mountains\, Colter reunites with search-and-rescue expe
+ rt Roger McLaren to search for the missing employees. Meanwhile\, Reenie 
+ reconnects with her estranged sister Charlotte and confronts lingering qu
+ estions about Adam.
+DTEND:20261207T024200Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261207T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Tracker (2024) - 4x09 - The Retreat
+UID:NzbDrone_episode_39853
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20261207T025500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261207T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Gilded Age - 4x06 - The Talk of the Town
+UID:NzbDrone_episode_39869
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261208T053500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261208T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x01 - Changing of the Guard
+UID:NzbDrone_episode_39309
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261208T061000Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261208T053500Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x02 - The Girl with the Curls
+UID:NzbDrone_episode_39311
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC Two
+DESCRIPTION:Sandi Toksvig presents an Xtra-curricular episode of QI and is
+  joined by Maisie Adam\, Tom Allen\, Lewis MacLeod and Alan Davies.
+DTEND:20261208T214500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261208T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:QI XL - 24x05 - Xtra Curricular
+UID:NzbDrone_episode_40294
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:Over Christmas\, J.D. and Dr. Cox work together on a tricky ca
+ se. Meanwhile\, Elliot manages an ER overflowing with patients and a surp
+ rising amount of holiday cheer.
+DTEND:20261210T012100Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261210T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Scrubs (2026) - 2x10 - My Wonderful Life
+UID:NzbDrone_episode_40601
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:You better bring your a-game tonight\, because DJ Nietzsche is
+  in the house at Wiskayok's most existential karaoke joint. Meanwhile\, M
+ isty attends a dinner party\, and Natalie tries walking a straighter edge
+ .
+DTEND:20261213T085700Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261213T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x04 - Burnout
+UID:NzbDrone_episode_39320
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DTEND:20261214T012400Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261214T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x11 - Bog
+UID:NzbDrone_episode_39810
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20261214T025500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261214T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Gilded Age - 4x07 - TBA
+UID:NzbDrone_episode_39870
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261215T053500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261215T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x03 - The Hothouse Flower
+UID:NzbDrone_episode_39312
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261215T061000Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261215T053500Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x04 - Doubles
+UID:NzbDrone_episode_39313
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC Two
+DESCRIPTION:Sandi Toksvig considers some Xs and exes with Melanie Bracewel
+ l\, Eshaan Akbar\, Ian Smith and Alan Davies
+DTEND:20261215T214500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261215T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:QI XL - 24x06 - Xs and Exes
+UID:NzbDrone_episode_40312
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:The Yellowjackets return to high school and learn to put the '
+ u' in 'trauma.' Gen worries that the gods will not save them. Misty tries
+  making friends and winning hearts while Geraldine comes along for a ride
+  to re-up on the connect.
+DTEND:20261220T085700Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261220T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x05 - Feed on the Weak
+UID:NzbDrone_episode_39321
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DTEND:20261221T012400Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261221T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x12 - The Offendables
+UID:NzbDrone_episode_39811
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20261221T025500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261221T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Gilded Age - 4x08 - TBA
+UID:NzbDrone_episode_39871
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261222T053500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261222T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x05 - Forced Perspective
+UID:NzbDrone_episode_39314
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC Two
+DESCRIPTION:Sandi Toksvig has an the Xmas episode of QI with Howard Goodal
+ l\, Lou Sanders\, Cally Beaton\, Alan Davies and special guest Dame Evely
+ n Glennie.
+DTEND:20261223T214500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261223T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:QI XL - 24x07 - Xmas
+UID:NzbDrone_episode_40602
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DTEND:20261227T085700Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261227T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x06 - TBA
+UID:NzbDrone_episode_39322
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DTEND:20261228T012400Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261228T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x13 - Lock\, Stock and One Stupid Narrator
+UID:NzbDrone_episode_39812
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261229T053500Z
+DTSTAMP:20261202T120001Z
+DTSTART:20261229T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x06 - London Bridges
+UID:NzbDrone_episode_39315
+END:VEVENT
+END:VCALENDAR
