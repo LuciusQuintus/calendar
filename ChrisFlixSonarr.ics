@@ -1,0 +1,391 @@
+BEGIN:VCALENDAR
+NAME:Sonarr TV Schedule
+PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
+VERSION:2.0
+X-WR-CALNAME:Sonarr TV Schedule
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:J.D. welcomes a familiar face back to the hospital\, while Ell
+ iot tries to manage her stress. Meanwhile\, Turk hits the basketball cour
+ t with Blake\, only to find his age is catching up with him.
+DTEND:20261203T012100Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261203T010000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Scrubs (2026) - 2x09 - My Worthless Peon
+UID:NzbDrone_episode_40600
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:YouTube
+DESCRIPTION:The mystery of Sutton Hoo takes an extraordinary turn! As Time
+  Team's second season in Garden Field reaches its dramatic conclusion\, t
+ he team race against time to uncover the secrets of this remarkable Anglo
+ -Saxon cemetery. And with just days left on the dig\, an incredible disco
+ very is about to emerge from the sand...\n\nThere's plenty to get excited
+  about this time around! Andy takes on the painstaking excavation of a my
+ sterious 'sand body' burial\, where the faintest traces in the sand begin
+  to reveal an extraordinary discovery. Could this be the breakthrough the
+  team have been hoping for? And what secrets will this remarkable grave r
+ eveal?\n\nMeanwhile\, a fascinating collection of grave goods\, including
+  amber and glass beads\, a silver ring and a mysterious knife\, begins to
+  shed new light on the people buried here. And the mystery of the extraor
+ dinary Bromeswell Bucket continues\, as new scientific evidence raises ev
+ en more questions about its origins and its possible connection to the ro
+ y
+DTEND:20261205T234500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261205T230000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Time Team - 25x04 - Shadows in the Sand | The Sutton Hoo Dig S2 Pa
+ rt 4
+UID:NzbDrone_episode_40775
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DESCRIPTION:Bart and Milhouse crash a bar mitzvah in tuxes and discover th
+ at no adult can resist a kid in formalwear. After Marge creates finger pu
+ ppet shows for Maggie\, Homer posts them online and believes she can beco
+ me a major performer for babies. This leads to an invitation to a baby en
+ tertainment festival in Texas.
+DTEND:20261207T012400Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261207T010000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Simpsons - 38x10 - Don't Marge with Texas
+UID:NzbDrone_episode_39809
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Ate already? Good\, because the official '96 Yellowjackets mem
+ orial service is now in session.
+DTEND:20261207T025700Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261207T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Yellowjackets - 4x03 - She's Made of Iron\, Sir
+UID:NzbDrone_episode_37906
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:CBS
+DESCRIPTION:When a corporate wilderness retreat takes a dangerous turn in 
+ the Sierra Nevada Mountains\, Colter reunites with search-and-rescue expe
+ rt Roger McLaren to search for the missing employees. Meanwhile\, Reenie 
+ reconnects with her estranged sister Charlotte and confronts lingering qu
+ estions about Adam.
+DTEND:20261207T024200Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261207T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Tracker (2024) - 4x09 - The Retreat
+UID:NzbDrone_episode_39853
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DESCRIPTION:Bertha and Larry take charge of George's business troubles\, M
+ arian weighs her options\, and Peggy meets William's Newport friends.
+DTEND:20261207T025500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261207T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Gilded Age - 4x06 - The Talk of the Town
+UID:NzbDrone_episode_39869
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DESCRIPTION:Our trio is forced to reckon with the fact that Cinda Canning 
+ called upon them to solve her murder. Returning to where she so hastily d
+ eparted – London – the trio look for evidence whilst meeting an eccentric
+  cast of residents in a whole new building…
+DTEND:20261208T053500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261208T050000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Only Murders in the Building - 6x01 - The Changing of the Guard
+UID:NzbDrone_episode_39309
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DESCRIPTION:After a disturbing discovery and a disastrous prison visit\, t
+ he trio dig deeper into Cinda Canning's final investigation. As clues pul
+ l them from the tabloids to a royal estate\, the trio begin to question e
+ verything they thought they knew about the case… and realize they may not
+  be the only ones searching for answers.
+DTEND:20261208T061000Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261208T053500Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Only Murders in the Building - 6x02 - The Girl with the Curls
+UID:NzbDrone_episode_39311
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC Two
+DESCRIPTION:Sandi Toksvig presents an Xtra-curricular episode of QI and is
+  joined by Maisie Adam\, Tom Allen\, Lewis MacLeod and Alan Davies.
+DTEND:20261208T214500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261208T210000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:QI XL - 24x05 - Xtra Curricular
+UID:NzbDrone_episode_40294
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:Over Christmas\, J.D. and Dr. Cox work together on a tricky ca
+ se. Meanwhile\, Elliot manages an ER overflowing with patients and a surp
+ rising amount of holiday cheer.
+DTEND:20261210T012100Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261210T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Scrubs (2026) - 2x10 - My Wonderful Life
+UID:NzbDrone_episode_40601
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DESCRIPTION:In the far-distant future (or maybe it's the past? -- it doesn
+ 't really matter) the Simpsons rule the worst planet in the galaxy. When 
+ an unexpected discovery suddenly makes them all incredibly wealthy\, Bart
+  and Lisa engage in a life-or-death battle to determine who will be Homer
+ 's heir.
+DTEND:20261214T012400Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261214T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x11 - Bog
+UID:NzbDrone_episode_39810
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:You better bring your a-game tonight\, because DJ Nietzsche is
+  in the house at Wiskayok's most existential karaoke joint. Meanwhile\, M
+ isty attends a dinner party\, and Natalie tries walking a straighter edge
+ .
+DTEND:20261214T025700Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261214T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x04 - Burnout
+UID:NzbDrone_episode_39320
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20261214T025500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261214T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Gilded Age - 4x07 - Vive la Révolution!
+UID:NzbDrone_episode_39870
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261215T053500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261215T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x03 - The Hothouse Flower
+UID:NzbDrone_episode_39312
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261215T061000Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261215T053500Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x04 - Doubles
+UID:NzbDrone_episode_39313
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC Two
+DESCRIPTION:Sandi Toksvig considers some Xs and exes with Melanie Bracewel
+ l\, Eshaan Akbar\, Ian Smith and Alan Davies.
+DTEND:20261215T214500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261215T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:QI XL - 24x06 - Xs and Exes
+UID:NzbDrone_episode_40312
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DESCRIPTION:Fresh out of jail and down on his luck\, Fat Tony goes legit a
+ nd becomes a "Cultural Sensitivity Consultant" for a mafia movie shooting
+  in Springfield. But will he take his new position seriously\, or go "mob
+ " with power?
+DTEND:20261221T012400Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261221T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x12 - The Offendables
+UID:NzbDrone_episode_39811
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:The Yellowjackets return to high school and learn to put the '
+ u' in 'trauma.' Gen worries that the gods will not save them. Misty tries
+  making friends and winning hearts while Geraldine comes along for a ride
+  to re-up on the connect.
+DTEND:20261221T025700Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261221T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x05 - Feed on the Weak
+UID:NzbDrone_episode_39321
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20261221T025500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261221T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Gilded Age - 4x08 - Break the Glass
+UID:NzbDrone_episode_39871
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261222T053500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261222T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x05 - Forced Perspective
+UID:NzbDrone_episode_39314
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC One
+DESCRIPTION:A little girl sees Father Christmas on the roof the night a sp
+ ate of robberies take place. Is Santa to blame? It's up to Humphrey to fi
+ nd out if he’s on the naughty list.
+DTEND:20261223T205800Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261223T200000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Beyond Paradise - 0x05 - Christmas Special 2026
+UID:NzbDrone_episode_40386
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC Two
+DESCRIPTION:Sandi Toksvig has an the Xmas episode of QI with Howard Goodal
+ l\, Lou Sanders\, Cally Beaton\, Alan Davies and special guest Dame Evely
+ n Glennie.
+DTEND:20261223T214500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261223T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:QI XL - 24x07 - Xmas
+UID:NzbDrone_episode_40602
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DESCRIPTION:One school. One scam. And one principal way over his head. Hom
+ er Simpson brings you the needlessly convoluted story of... LOCK\, STOCK 
+ AND ONE STUPID NARRATOR!
+DTEND:20261228T012400Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261228T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x13 - Lock\, Stock and One Stupid Narrator
+UID:NzbDrone_episode_39812
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DTEND:20261228T025700Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261228T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x06 - TBA
+UID:NzbDrone_episode_39322
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20261229T053500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261229T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x06 - London Bridges
+UID:NzbDrone_episode_39315
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:AMC
+DTEND:20261231T024500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20261231T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Anne Rice's Mayfair Witches - 3x01 - TBA
+UID:NzbDrone_episode_39778
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DTEND:20270104T012400Z
+DTSTAMP:20261209T120001Z
+DTSTART:20270104T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x14 - Billionaire on the Bayou
+UID:NzbDrone_episode_39813
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:FOX
+DTEND:20270104T014800Z
+DTSTAMP:20261209T120001Z
+DTSTART:20270104T012400Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Simpsons - 38x15 - Lenny Goes Squiggy
+UID:NzbDrone_episode_39814
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DTEND:20270104T025700Z
+DTSTAMP:20261209T120001Z
+DTSTART:20270104T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x07 - TBA
+UID:NzbDrone_episode_39323
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Hulu
+DTEND:20270105T053500Z
+DTSTAMP:20261209T120001Z
+DTSTART:20270105T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Only Murders in the Building - 6x07 - The Country House
+UID:NzbDrone_episode_39316
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DTEND:20270106T024400Z
+DTSTAMP:20261209T120001Z
+DTSTART:20270106T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:High Potential - 3x01 - Garage Band
+UID:NzbDrone_episode_39042
+END:VEVENT
+END:VCALENDAR
